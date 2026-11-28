@@ -2,11 +2,6 @@
 
 # Riyadh Parking Finder — مكتشف مواقف الرياض 🅿️🇸🇦
 
-![React](https://img.shields.io/badge/React-18-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Leaflet](https://img.shields.io/badge/Leaflet-Interactive_Map-199900?style=flat-square&logo=leaflet&logoColor=white)
-![OpenStreetMap](https://img.shields.io/badge/Data-OpenStreetMap_Overpass-7EBC6F?style=flat-square&logo=openstreetmap&logoColor=white)
-![RTL Support](https://img.shields.io/badge/UI-Arabic_RTL-006C35?style=flat-square)
-
 تطبيق ويب ذكي ومتجاوب يتيح لسكان وزوار مدينة **الرياض** اكتشاف مواقف السيارات القريبة من موقعهم الحالي بسهولة، مع خريطة حرارية سحابية تفاعلية لتوضيح مستويات التوفر وتجنب المناطق المزدحمة، بواجهة عربية كاملة تدعم الاتجاه من اليمين إلى اليسار (`RTL`) وهوية بصرية مستوحاة من مدينة الرياض.
 
 ---
@@ -66,5 +61,38 @@
 ---
 
 ## 📁 هيكل المشروع
+
+## طريقة التشغيل محلياً
+
+
+
+استنساخ المستودع أو فتح مجلد المشروع:
+```bash
+
+git clone https://github.com/mahax9202-droid/Riyadh-Parking-Finder.git
+
+cd Riyadh-Parking-Finder
+
+```
+
+2. تشغيل خادم محلي بسيط (مثلاً باستخدام Python):
+
+```bash
+
+py -m http.server 8090
+
+```
+
+3. فتح المتصفح على الرابط:
+
+`http://localhost:8090`
+
+
+
+---
+
+
+
+**Riyadh Parking Finder | By Maha Alqahtani**
 
 ```text
