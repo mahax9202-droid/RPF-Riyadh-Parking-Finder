@@ -60,39 +60,11 @@
 
 ---
 
-## 📁 هيكل المشروع
+## المشروع
 
-## طريقة التشغيل محلياً
-
-
-
-استنساخ المستودع أو فتح مجلد المشروع:
-```bash
-
-git clone https://github.com/mahax9202-droid/Riyadh-Parking-Finder.git
-
-cd Riyadh-Parking-Finder
-
-```
-
-2. تشغيل خادم محلي بسيط (مثلاً باستخدام Python):
-
-```bash
-
-py -m http.server 8090
-
-```
-
-3. فتح المتصفح على الرابط:
-
-`http://localhost:8090`
-
-
-
----
 
 
 
 **Riyadh Parking Finder | By Maha Alqahtani**
 
-```text
+````http://localhost:8090`
